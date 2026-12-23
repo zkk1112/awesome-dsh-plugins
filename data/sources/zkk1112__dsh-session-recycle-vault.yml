@@ -1,0 +1,10 @@
+repo: zkk1112/dsh-session-recycle-vault
+name: 会话回收站 Vault
+summary: DSH会话回收站，误删会话移入独立回收站，保留完整上下文日志
+description: 为 DeepSeek Harness 打造的会话回收站插件。误删的会话会安全移入侧栏独立的回收站，保留完整日志、上下文和原工作区信息；默认保留7天，可选15或30天，支持只读预览、搜索排序、恢复原工作区、彻底删除和清空。运行中的会话会先确认再安全停止，过期内容自动清理，让每次删除都留有余地。
+author: zkk1112
+license: MIT
+tags:
+  - dsh-plugin
+  - session
+  - recycle
